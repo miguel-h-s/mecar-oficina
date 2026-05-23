@@ -1,0 +1,433 @@
+/* Variáveis para facilitar futuras trocas de cor */
+:root {
+    --azul-logo: #0073CF;
+    --cinza-escuro: #1A1A1A;
+    --prata: #C0C0C0;
+    --fundo-escuro: #001529; /* Um azul quase preto para o body */
+}
+
+/* Reset básico */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: var(--fundo-escuro);
+    color: #FFFFFF;
+}
+
+/* Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--cinza-escuro);
+    border-bottom: 2px solid var(--azul-logo);
+}
+
+.logo img {
+    height: 60px; /* Ajuste conforme o tamanho da sua imagem */
+    display: block;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    color: var(--prata);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--azul-logo);
+}
+
+/* Conteúdo Principal */
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* Seção Hero */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--prata);
+}
+
+/* Botão Principal Estilo Mecar */
+.btn-principal {
+    display: inline-block;
+    background-color: var(--azul-logo);
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-principal:hover {
+    background-color: #00569d;
+    box-shadow: 0 0 15px rgba(0, 115, 207, 0.4);
+}
+
+/* Grid de Destaques (Features) */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-item {
+    padding: 25px;
+    border-left: 4px solid var(--azul-logo);
+    background-color: rgba(255, 255, 255, 0.05); /* Fundo sutil */
+    border-radius: 0 8px 8px 0;
+}
+
+.feature-item h3 {
+    color: var(--azul-logo);
+    margin-top: 0;
+}
+
+.feature-item p {
+    color: #d1d1d1;
+    font-size: 0.95rem;
+}
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    font-size: 0.85rem;
+    color: var(--prata);
+}
+
+/* Página Sobre */
+.sobre-container {
+    padding: 40px 0;
+}
+
+.sobre-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.sobre-header h1 {
+    font-size: 2.5rem;
+    color: var(--azul-logo); /* Usando a cor da logo que extraímos */
+}
+
+.subtitle {
+    font-style: italic;
+    color: var(--prata);
+}
+
+.sobre-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide em duas colunas no PC */
+    gap: 40px;
+}
+
+.sobre-texto p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #f2f2f2;
+}
+
+.sobre-valores {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 3px solid var(--azul-logo);
+}
+
+.sobre-valores h3 {
+    color: var(--azul-logo);
+    margin-bottom: 20px;
+}
+
+.sobre-valores ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sobre-valores li {
+    margin-bottom: 15px;
+    color: var(--prata);
+}
+
+.sobre-valores li strong {
+    color: #FFFFFF;
+    display: block;
+    font-size: 1.1rem;
+}
+
+/* Ajuste para celular */
+@media (max-width: 768px) {
+    .sobre-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+.galeria {
+    text-align: center;
+    padding: 20px;
+}
+
+.galeria h1 {
+    color: var(--azul-logo);
+}
+
+.fotos-list {
+    line-height: 0;
+    column-count: 2; /* Divide em 2 colunas */
+    column-gap: 10px; /* Espaço entre as colunas */
+}
+
+.fotos-list img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px; /* Espaço entre as fotos */
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* No celular, vira uma coluna só */
+@media (max-width: 600px) {
+    .fotos-list {
+        column-count: 1;
+    }
+}
+
+/* Página de Contato */
+.contato-container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contato-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--azul-logo);
+    display: inline-block;
+    max-width: 500px;
+}
+
+.aviso-loc {
+    color: var(--prata);
+    font-size: 0.9rem;
+    margin: 20px 0;
+}
+
+/* --- BOTÃO FLUTUANTE --- */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366; /* Verde oficial do WhatsApp */
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128c7e;
+}
+
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Ajuste para telas pequenas (não tampar conteúdo) */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+.marcas-parceiras {
+    overflow: hidden; /* Garante que nada saia da seção */
+    padding: 40px 0;
+}
+
+.slider {
+    background: transparent;
+    height: 80px; /* Altura fixa para o container */
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.slide-track {
+    display: flex;
+    width: calc(150px * 16); /* Largura de cada slide (150px) x total de slides (12) */
+    animation: scroll 20s linear infinite;
+}
+
+.slide {
+    height: 80px;
+    width: 150px; /* Largura fixa para cada "espaço" de logo */
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.slide img {
+    max-width: 100px; /* ISSO impede que fiquem enormes */
+    max-height: 50px;
+    filter: grayscale(100%) brightness(2);
+    opacity: 0.7;
+}
+
+/* A animação precisa mover exatamente METADE da largura do track */
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-150px * 8)); } /* Move 6 slides para a esquerda */
+}
+
+/* --- PAGINA 404 (UNIFICADA) --- */
+.not-found {
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+}
+
+.not-found h1 {
+  font-size: clamp(80px, 15vw, 120px); /* Ajusta conforme a tela */
+  margin: 0;
+  color: var(--azul-logo);
+  text-shadow: 0 0 20px rgba(0, 115, 207, 0.5);
+}
+
+.not-found h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--prata);
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* --- ANIMAÇÕES --- */
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* --- COMPORTAMENTO DE SCROLL SUAVE --- */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- BOTÃO VOLTAR AO TOPO --- */
+.btn-topo {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 40px;
+    left: 40px; /* Fica no lado oposto ao do WhatsApp */
+    background-color: var(--azul-logo);
+    color: #FFFFFF;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-topo:hover {
+    transform: scale(1.1);
+    background-color: #00569d;
+}
+
+/* Ajuste para telas pequenas (celular) */
+@media (max-width: 768px) {
+    /* Faz o cabeçalho alinhar em linha vertical no celular */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 1rem 20px;
+    }
+
+    /* Centraliza a lista de links e distribui o espaço */
+    .navbar ul {
+        width: 100%;
+        justify-content: center;
+        gap: 15px; /* Espaçamento moderno entre os links */
+    }
+
+    .navbar li {
+        margin-left: 0; /* Remove a margem antiga do PC */
+    }
+
+    /* Aumenta a área do clique para os dedos do usuário */
+    .navbar a {
+        padding: 10px 5px;
+        display: inline-block;
+        font-size: 1.1rem; 
+    }
+}
